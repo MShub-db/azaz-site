@@ -1,0 +1,6 @@
+{
+  "name": "AZAZ Trading LLC — Commercial Cold Storage Sharjah",
+  "description": "Commercial chilled and cold storage facility on Maleha Street, Industrial Area 17, Sharjah, UAE. 13 temperature-controlled rooms (-2°C to +5°C) for dry fruits, nuts, chocolates, and packaged foods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
