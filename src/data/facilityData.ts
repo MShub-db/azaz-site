@@ -54,7 +54,7 @@ export const BUSINESS_INFO = {
   name: 'AZAD Trading LLC',
   shortName: 'AZAD Trading LLC',
   businessType: 'Commercial Chilled Storage & Cold Storage Facility',
-  address: 'Maleha Street, Industrial Area 17, Sharjah, UAE',
+  address: '7CJX+G6 Sharjah, Maleha Street, Industrial Area 17, Sharjah, UAE',
   street: 'Maleha Street',
   district: 'Industrial Area 17',
   emirate: 'Sharjah, United Arab Emirates',
@@ -68,9 +68,9 @@ export const BUSINESS_INFO = {
   temperatureRange: '-2°C to +5°C',
   websiteLabel: 'www.azazgroup.ae',
   mapsQueryUrl:
-    'https://www.google.com/maps/search/?api=1&query=Maleha+Street,+Industrial+Area+17,+Sharjah,+UAE',
+    'https://google.com',
   mapsEmbedUrl:
-    'https://maps.google.com/maps?q=Maleha%20Street%20Industrial%20Area%2017%20Sharjah%20UAE&t=&z=14&ie=UTF8&iwloc=&output=embed',
+    'https://google.com',
 };
 
 export const FACILITY_VIDEO = {
