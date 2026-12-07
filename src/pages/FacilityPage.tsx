@@ -60,7 +60,7 @@ export function FacilityPage({ onNavigate, onSelectPhoto }: FacilityPageProps) {
                 <span>Genuine Facility Photographs</span>
               </p>
               <h2 className="mt-1 font-display text-2xl font-bold text-[#0A2240] sm:text-3xl">
-                Inside AZAZ Trading LLC, Industrial Area 17
+                Inside AZAD Trading LLC, Industrial Area 17
               </h2>
             </div>
             <p className="text-xs text-slate-500">
@@ -255,7 +255,7 @@ export function FacilityPage({ onNavigate, onSelectPhoto }: FacilityPageProps) {
                 Confirm Current Room Occupancy & Sizing
               </h3>
               <p className="mt-1 text-sm text-slate-600">
-                Contact AZAZ Trading LLC management to verify which of the 13 rooms match your
+                Contact AZAD Trading LLC management to verify which of the 13 rooms match your
                 pallet count and target temperature.
               </p>
             </div>
