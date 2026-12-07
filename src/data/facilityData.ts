@@ -67,10 +67,10 @@ export const BUSINESS_INFO = {
   roomCount: 13,
   temperatureRange: '-2°C to +5°C',
   websiteLabel: 'www.azazgroup.ae',
-       mapsQueryUrl:
-    'https://www.' + 'google.com' + '/maps/search/?api=1&query=' + encodeURIComponent('7CJX+G6 Sharjah, Maleha Street, Industrial Area 17, Sharjah, UAE'),
+         mapsQueryUrl:
+    'https://www.' + 'google.com' + '/maps/search/?api=1&query=' + encodeURIComponent('7CJX+G6 Sharjah'),
   mapsEmbedUrl:
-    'https://maps.' + 'google.com' + '/maps?q=' + encodeURIComponent('7CJX+G6 Sharjah, Maleha Street, Industrial Area 17, Sharjah, UAE') + '&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    'https://maps.' + 'google.com' + '/maps?q=' + encodeURIComponent('7CJX+G6 Sharjah') + '&t=&z=17&ie=UTF8&iwloc=&output=embed',
 };
 
 export const FACILITY_VIDEO = {
