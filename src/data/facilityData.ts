@@ -67,7 +67,7 @@ export const BUSINESS_INFO = {
   roomCount: 13,
   temperatureRange: '-2°C to +5°C',
   websiteLabel: 'www.azazgroup.ae',
-  mapsQueryUrl:
+    mapsQueryUrl:
     'https://google.com',
   mapsEmbedUrl:
     'https://google.com',
@@ -238,7 +238,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     description:
       'Flexible short-duration chilled room allocation for seasonal shipments, port clearance buffers, and temporary wholesale stock.',
     managementNote:
-      'Confirm minimum booking period, rate structure, and room availability with AZAD Trading LLC management.',
+      'Confirm minimum booking period, rate structure, and room availability.',
   },
   {
     id: 'long-term',
@@ -258,7 +258,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     description:
       'Structured pallet-position storage inside steel-racked chilled rooms for standardized commercial consignments.',
     managementNote:
-      'Confirm accepted pallet dimensions, stacking limits, and per-pallet availability with management.',
+      'Confirm accepted pallet dimensions, stacking limits, and per-pallet availability.',
   },
   {
     id: 'receiving-dispatch',
@@ -268,7 +268,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     description:
       'Scheduled inbound receiving and outbound dispatch coordination at our Industrial Area 17 facility.',
     managementNote:
-      'Confirm dispatch gate hours, documentation workflow, and lead-time requirements with management.',
+      'Confirm dispatch gate hours, documentation workflow, and lead-time requirements.',
   },
   {
     id: 'loading-unloading',
@@ -288,7 +288,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     description:
       'Periodic stock movement summaries and batch-level inventory records for stored commercial consignments.',
     managementNote:
-      'Confirm reporting format, update frequency, and stock tracking procedure with management.',
+      'Confirm reporting format, update frequency, and stock tracking procedure.',
   },
   {
     id: 'custom-arrangements',
