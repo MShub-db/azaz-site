@@ -75,7 +75,7 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
             Chilled Storage Services
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-600">
-            AZAZ Trading LLC operates temperature-controlled chilled storage across 13 cold rooms
+            AZAD Trading LLC operates temperature-controlled chilled storage across 13 cold rooms
             (-2°C to +5°C) in Sharjah, alongside flexible handling and storage arrangements
             coordinated directly with management.
           </p>
