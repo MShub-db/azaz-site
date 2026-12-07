@@ -26,7 +26,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
             e.preventDefault();
             handleNavClick('home');
           }}
-          className="inline-flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-[#0A2240] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-700"
+          className="inline-flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-[#0F2942] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8102E]"
         >
           <AzazGroupLogo className="h-10 w-10" />
           <span>{BUSINESS_INFO.shortName}</span>
@@ -48,17 +48,17 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
                   handleNavClick(item.id);
                 }}
                 aria-current={isActive ? 'page' : undefined}
-                className={`relative py-1 whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-700 ${
+                className={`relative py-1 whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8102E] ${
                   isActive
-                    ? 'text-[#0A2240] font-semibold'
-                    : 'text-slate-600 hover:text-[#0A2240]'
+                    ? 'text-[#0F2942] font-semibold'
+                    : 'text-slate-600 hover:text-[#0F2942]'
                 }`}
               >
                 {item.label}
                 {isActive && (
                   <span
                     aria-hidden="true"
-                    className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-sky-700"
+                    className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#C8102E]"
                   />
                 )}
               </a>
@@ -71,7 +71,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
           <button
             type="button"
             onClick={() => handleNavClick('contact')}
-            className="hidden sm:inline-flex items-center justify-center rounded-md bg-[#0A2240] px-4 py-2 text-xs font-semibold text-white transition-colors duration-150 hover:bg-[#13355F] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
+            className="hidden sm:inline-flex items-center justify-center rounded-md bg-[#C8102E] px-4 py-2 text-xs font-semibold text-white shadow-xs transition-colors duration-150 hover:bg-[#A30D25] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8102E]"
           >
             Request Quotation
           </button>
@@ -81,7 +81,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8102E]"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -104,12 +104,12 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
                   }}
                   className={`flex min-h-[44px] items-center justify-between rounded-md px-3 py-2 text-sm font-medium transition-colors ${
                     isActive
-                      ? 'bg-sky-50 text-[#0A2240] font-semibold'
+                      ? 'bg-red-50 text-[#0F2942] font-semibold'
                       : 'text-slate-700 hover:bg-slate-50'
                   }`}
                 >
                   <span>{item.label}</span>
-                  {isActive && <span className="text-xs text-sky-700">Current</span>}
+                  {isActive && <span className="text-xs font-semibold text-[#C8102E]">Current</span>}
                 </a>
               );
             })}
@@ -117,7 +117,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
               <button
                 type="button"
                 onClick={() => handleNavClick('contact')}
-                className="w-full min-h-[44px] rounded-md bg-[#0A2240] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#13355F] cursor-pointer"
+                className="w-full min-h-[44px] rounded-md bg-[#C8102E] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#A30D25] cursor-pointer"
               >
                 Request Quotation
               </button>
