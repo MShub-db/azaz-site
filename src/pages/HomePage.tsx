@@ -49,12 +49,12 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
                     className="font-display font-bold tracking-tight text-[#0A2240] leading-[1.12]"
                     style={{ fontSize: 'clamp(2rem, 3.6vw, 3.1rem)', textWrap: 'balance' }}
                   >
-                    AZAZ Trading LLC — Commercial Cold Storage Sharjah
+                    AZAD Trading LLC — Commercial Cold Storage Sharjah
                   </h1>
                 </div>
 
                 <p className="max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-                  AZAZ Trading LLC operates 13 temperature-controlled cold storage rooms in
+                  AZAD Trading LLC operates 13 temperature-controlled cold storage rooms in
                   Industrial Area 17, Sharjah, maintaining steady chilled temperatures from{' '}
                   <span className="font-mono tabular-nums font-semibold text-[#0A2240]">
                     -2°C to +5°C
