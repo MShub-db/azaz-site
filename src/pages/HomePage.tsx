@@ -31,22 +31,23 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
   return (
     <div>
       {/* Hero Section */}
-      <section className="border-b border-slate-200 bg-white">
+      <section className="border-b border-slate-200 bg-gradient-to-b from-[#F8FAFC] to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
           <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="flex flex-col justify-between space-y-8 lg:col-span-7">
               <div className="space-y-5">
-                <p className="text-xs font-semibold tracking-wide text-sky-800">
-                  Maleha Street, Industrial Area 17 &middot; Sharjah, UAE
-                </p>
+                <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1 text-xs font-semibold tracking-wide text-[#0F2942] shadow-2xs">
+                  <span className="h-2 w-2 rounded-full bg-[#C8102E]" aria-hidden="true" />
+                  <span>Maleha Street, Industrial Area 17 &middot; Sharjah, UAE</span>
+                </div>
 
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-                  <div className="shrink-0 rounded-lg border border-slate-200 bg-white p-2">
+                  <div className="shrink-0 rounded-lg border border-slate-200 bg-white p-2 shadow-2xs">
                     <AzazGroupLogo className="h-24 w-24 sm:h-28 sm:w-28" />
                   </div>
 
                   <h1
-                    className="font-display font-bold tracking-tight text-[#0A2240] leading-[1.12]"
+                    className="font-display font-bold tracking-tight text-[#0F2942] leading-[1.12]"
                     style={{ fontSize: 'clamp(2rem, 3.6vw, 3.1rem)', textWrap: 'balance' }}
                   >
                     AZAD Trading LLC — Commercial Cold Storage Sharjah
@@ -56,7 +57,7 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
                 <p className="max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
                   AZAD Trading LLC operates 13 temperature-controlled cold storage rooms in
                   Industrial Area 17, Sharjah, maintaining steady chilled temperatures from{' '}
-                  <span className="font-mono tabular-nums font-semibold text-[#0A2240]">
+                  <span className="font-mono tabular-nums font-semibold text-[#0F2942]">
                     -2°C to +5°C
                   </span>{' '}
                   for commercial food importers, wholesalers, and distributors across the UAE.
@@ -68,7 +69,7 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
                   <button
                     type="button"
                     onClick={() => onNavigate('contact')}
-                    className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md bg-[#0A2240] px-6 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#13355F] cursor-pointer whitespace-nowrap"
+                    className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md bg-[#C8102E] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors duration-150 hover:bg-[#A30D25] cursor-pointer whitespace-nowrap"
                   >
                     <span>Request Storage Quotation</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -78,9 +79,9 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
                     href={buildWhatsAppUrl()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-[#0A2240] transition-colors duration-150 hover:bg-slate-50 whitespace-nowrap"
+                    className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md border border-[#0F2942]/20 bg-white px-5 py-3 text-sm font-semibold text-[#0F2942] transition-colors duration-150 hover:bg-slate-50 whitespace-nowrap"
                   >
-                    <MessageCircle className="h-4 w-4 text-sky-700" aria-hidden="true" />
+                    <MessageCircle className="h-4 w-4 text-[#C8102E]" aria-hidden="true" />
                     <span>WhatsApp</span>
                   </a>
                 </div>
@@ -89,7 +90,7 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
                   Direct enquiries:{' '}
                   <a
                     href={`mailto:${BUSINESS_INFO.email}`}
-                    className="font-medium text-slate-700 underline underline-offset-4 hover:text-[#0A2240]"
+                    className="font-medium text-slate-700 underline underline-offset-4 hover:text-[#0F2942]"
                   >
                     {BUSINESS_INFO.email}
                   </a>{' '}
@@ -99,14 +100,14 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="group relative h-full min-h-[320px] overflow-hidden rounded-lg border border-slate-200 bg-slate-100 lg:min-h-[420px]">
+              <div className="group relative h-full min-h-[320px] overflow-hidden rounded-lg border border-slate-200 bg-slate-100 shadow-xs lg:min-h-[420px]">
                 <img
                   src={heroPhoto.src}
                   alt={heroPhoto.title}
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover object-[50%_14%] transition-transform duration-300 group-hover:scale-[1.02]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A2240]/85 via-[#0A2240]/20 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F2942]/90 via-[#0F2942]/25 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 text-white">
                   <p className="text-xs font-medium text-sky-200">{heroPhoto.areaLabel}</p>
                   <p className="mt-1 font-display text-base font-semibold">{heroPhoto.title}</p>
@@ -136,12 +137,12 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
 
           {/* Full-width 4-column facility highlights strip */}
           <div className="mt-12 grid grid-cols-1 gap-4 border-t border-slate-200 pt-8 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="rounded-md border border-slate-200 bg-slate-50/70 p-5">
-              <div className="flex items-center gap-2 text-xs font-semibold text-sky-800">
+            <div className="rounded-md border border-slate-200 bg-white p-5 shadow-2xs">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#C8102E]">
                 <Building2 className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Chilled Chambers</span>
               </div>
-              <p className="mt-2 font-mono tabular-nums text-2xl font-bold text-[#0A2240]">
+              <p className="mt-2 font-mono tabular-nums text-2xl font-bold text-[#0F2942]">
                 13 Rooms
               </p>
               <p className="mt-1 text-xs leading-relaxed text-slate-600">
@@ -149,12 +150,12 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
               </p>
             </div>
 
-            <div className="rounded-md border border-slate-200 bg-slate-50/70 p-5">
-              <div className="flex items-center gap-2 text-xs font-semibold text-sky-800">
+            <div className="rounded-md border border-slate-200 bg-white p-5 shadow-2xs">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#C8102E]">
                 <Thermometer className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Operating Range</span>
               </div>
-              <p className="mt-2 font-mono tabular-nums text-2xl font-bold text-[#0A2240]">
+              <p className="mt-2 font-mono tabular-nums text-2xl font-bold text-[#0F2942]">
                 -2°C to +5°C
               </p>
               <p className="mt-1 text-xs leading-relaxed text-slate-600">
@@ -162,20 +163,19 @@ export function HomePage({ onNavigate, onSelectPhoto }: HomePageProps) {
               </p>
             </div>
 
-            <div className="rounded-md border border-slate-200 bg-slate-50/70 p-5">
-              <div className="flex items-center gap-2 text-xs font-semibold text-sky-800">
+            <div className="rounded-md border border-slate-200 bg-white p-5 shadow-2xs">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#C8102E]">
                 <Snowflake className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Room Flexibility</span>
               </div>
-              <p className="mt-2 font-display text-2xl font-bold text-[#0A2240]">
+              <p className="mt-2 font-display text-2xl font-bold text-[#0F2942]">
                 Multi-Setting
               </p>
               <p className="mt-1 text-xs leading-relaxed text-slate-600">
                 Different rooms set to different chilled temperatures as required.
               </p>
             </div>
-
-            <div className="rounded-md border border-slate-200 bg-slate-50/70 p-5">
+                         <div className="rounded-md border border-slate-200 bg-slate-50/70 p-5">
               <div className="flex items-center gap-2 text-xs font-semibold text-sky-800">
                 <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Sharjah Location</span>
