@@ -51,8 +51,8 @@ export interface FacilityPhoto {
 }
 
 export const BUSINESS_INFO = {
-  name: 'AZAZ Trading LLC',
-  shortName: 'AZAZ Trading LLC',
+  name: 'AZAD Trading LLC',
+  shortName: 'AZAD Trading LLC',
   businessType: 'Commercial Chilled Storage & Cold Storage Facility',
   address: 'Maleha Street, Industrial Area 17, Sharjah, UAE',
   street: 'Maleha Street',
@@ -75,7 +75,7 @@ export const BUSINESS_INFO = {
 
 export const FACILITY_VIDEO = {
   src: '/assets/aistudio/Cold_Store_Video_d3986fed.mp4',
-  title: 'AZAZ Trading LLC — Facility Operations & Chilled Storage Units',
+  title: 'AZAD Trading LLC — Facility Operations & Chilled Storage Units',
   note: 'Video walkthrough of chilled storage aisles, pallet racking, insulated cold room doors, and Maleha Street loading operations. Facility operates 13 confirmed cold storage rooms (-2°C to +5°C); contact management for current unit dimensions and availability.',
 };
 
@@ -122,16 +122,16 @@ export const NAV_ITEMS: NavItem[] = [
   {
     id: 'home',
     label: 'Home',
-    pageTitle: 'AZAZ Trading LLC — Commercial Cold Storage in Sharjah, UAE',
+    pageTitle: 'AZAD Trading LLC — Commercial Cold Storage in Sharjah, UAE',
     metaDescription:
       'Commercial chilled storage facility on Maleha Street, Industrial Area 17, Sharjah, UAE. 13 temperature-controlled rooms (-2°C to +5°C).',
   },
   {
     id: 'about',
     label: 'About Us',
-    pageTitle: 'About Us | AZAZ Trading LLC — Food Storage Warehouse Sharjah',
+    pageTitle: 'About Us | AZAD Trading LLC — Food Storage Warehouse Sharjah',
     metaDescription:
-      'Learn about AZAZ Trading LLC, a commercial cold storage facility on Maleha Street, Industrial Area 17, Sharjah serving UAE food importers and distributors.',
+      'Learn about AZAD Trading LLC, a commercial cold storage facility on Maleha Street, Industrial Area 17, Sharjah serving UAE food importers and distributors.',
   },
   {
     id: 'services',
@@ -157,16 +157,16 @@ export const NAV_ITEMS: NavItem[] = [
   {
     id: 'why-choose-us',
     label: 'Why Us',
-    pageTitle: 'Why Choose AZAZ Trading LLC | Chilled Storage in UAE',
+    pageTitle: 'Why Choose AZAD Trading LLC | Chilled Storage in UAE',
     metaDescription:
       'Strategic Maleha Street Sharjah location, 13 individually regulated rooms (-2°C to +5°C), and direct management coordination.',
   },
   {
     id: 'contact',
     label: 'Contact',
-    pageTitle: 'Contact Us & Request Quote | AZAZ Trading LLC Sharjah',
+    pageTitle: 'Contact Us & Request Quote | AZAD Trading LLC Sharjah',
     metaDescription:
-      'Request a commercial cold storage quotation or contact AZAZ Trading LLC on Maleha Street, Industrial Area 17, Sharjah via email (info@azazgroup.ae) or WhatsApp.',
+      'Request a commercial cold storage quotation or contact AZAD Trading LLC on Maleha Street, Industrial Area 17, Sharjah via email (info@azazgroup.ae) or WhatsApp.',
   },
 ];
 
@@ -238,7 +238,7 @@ export const INITIAL_SERVICES: ServiceItem[] = [
     description:
       'Flexible short-duration chilled room allocation for seasonal shipments, port clearance buffers, and temporary wholesale stock.',
     managementNote:
-      'Confirm minimum booking period, rate structure, and room availability with AZAZ Trading LLC management.',
+      'Confirm minimum booking period, rate structure, and room availability with AZAD Trading LLC management.',
   },
   {
     id: 'long-term',
@@ -322,7 +322,7 @@ export const STORAGE_ROOMS: StorageRoom[] = Array.from({ length: 13 }, (_, idx) 
 
 export function buildWhatsAppUrl(customMessage?: string): string {
   const defaultMsg =
-    'Hello AZAZ Trading LLC, I would like to enquire about chilled storage availability (-2°C to +5°C) at your Industrial Area 17, Sharjah facility.';
+    'Hello AZAD Trading LLC, I would like to enquire about chilled storage availability (-2°C to +5°C) at your Industrial Area 17, Sharjah facility.';
   const text = encodeURIComponent(customMessage || defaultMsg);
   return `https://wa.me/${BUSINESS_INFO.whatsappNumberRaw}?text=${text}`;
 }
