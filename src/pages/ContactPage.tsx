@@ -16,10 +16,10 @@ export function ContactPage({ defaultCategory }: ContactPageProps) {
             Contact Us &middot; Direct Storage Quotations
           </p>
           <h1 className="mt-2 font-display text-3xl font-bold tracking-tight text-[#0A2240] sm:text-4xl">
-            Contact AZAZ Trading LLC & Request a Storage Quotation
+            Contact AZAD Trading LLC & Request a Storage Quotation
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-600">
-            Reach our management team at our Industrial Area 17 facility in Sharjah by telephone,
+            Reach our team at our Industrial Area 17 facility in Sharjah by telephone,
             email (<span className="font-semibold text-[#0A2240]">{BUSINESS_INFO.email}</span>),
             WhatsApp, or by completing the quotation form below.
           </p>
@@ -168,7 +168,7 @@ export function ContactPage({ defaultCategory }: ContactPageProps) {
 
           <div className="overflow-hidden rounded-lg border border-slate-300 bg-white">
             <iframe
-              title="AZAZ Trading LLC — Maleha Street, Industrial Area 17, Sharjah, UAE"
+              title="AZAD Trading LLC — Maleha Street, Industrial Area 17, Sharjah, UAE"
               src={BUSINESS_INFO.mapsEmbedUrl}
               className="h-[360px] w-full border-0 sm:h-[420px]"
               loading="lazy"
