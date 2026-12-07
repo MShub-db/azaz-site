@@ -7,7 +7,7 @@ interface FooterProps {
 
 export function Footer({ onNavigate }: FooterProps) {
   return (
-    <footer className="border-t border-slate-200 bg-[#0A2240] text-slate-200">
+    <footer className="border-t border-slate-200 bg-[#0F2942] text-slate-200">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5 space-y-4">
@@ -76,7 +76,7 @@ export function Footer({ onNavigate }: FooterProps) {
               <button
                 type="button"
                 onClick={() => onNavigate('contact')}
-                className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-sky-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-sky-500 cursor-pointer whitespace-nowrap"
+                className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#C8102E] px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#A30D25] cursor-pointer whitespace-nowrap"
               >
                 Request a Quotation
               </button>
@@ -93,7 +93,7 @@ export function Footer({ onNavigate }: FooterProps) {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-slate-800 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 flex flex-col gap-3 border-t border-slate-700/80 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
           <p>
             &copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. Maleha Street, Industrial
             Area 17, Sharjah, UAE.
