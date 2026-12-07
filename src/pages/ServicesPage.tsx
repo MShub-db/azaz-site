@@ -138,7 +138,7 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
                 Storage & Handling Service Categories
               </h2>
               <p className="text-sm leading-relaxed text-slate-600">
-                Review each service category below and contact AZAZ Trading LLC management to
+                Review each service category below and contact AZAD Trading LLC management to
                 confirm availability and operational terms for your consignment.
               </p>
             </div>
