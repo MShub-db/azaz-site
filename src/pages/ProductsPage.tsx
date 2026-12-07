@@ -114,7 +114,7 @@ export function ProductsPage({ onNavigate, onSelectPhoto }: ProductsPageProps) {
                   Storage Exclusions & Environmental Conditions
                 </h2>
                 <p className="text-sm leading-relaxed text-slate-600">
-                  To ensure product safety and clear expectations for every client, AZAZ Trading
+                  To ensure product safety and clear expectations for every client, AZAD Trading
                   LLC enforces operational standards across all 13 rooms:
                 </p>
                 <div className="pt-2 text-sm text-slate-700">
